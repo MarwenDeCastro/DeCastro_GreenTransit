@@ -1,0 +1,14 @@
+C:\Users\MarwenGwapo\Documents\C#_Projects\DeCastro_GreenTransit\bin\Debug\net8.0\DeCastro_GreenTransit.exe
+C:\Users\MarwenGwapo\Documents\C#_Projects\DeCastro_GreenTransit\bin\Debug\net8.0\DeCastro_GreenTransit.deps.json
+C:\Users\MarwenGwapo\Documents\C#_Projects\DeCastro_GreenTransit\bin\Debug\net8.0\DeCastro_GreenTransit.runtimeconfig.json
+C:\Users\MarwenGwapo\Documents\C#_Projects\DeCastro_GreenTransit\bin\Debug\net8.0\DeCastro_GreenTransit.dll
+C:\Users\MarwenGwapo\Documents\C#_Projects\DeCastro_GreenTransit\bin\Debug\net8.0\DeCastro_GreenTransit.pdb
+C:\Users\MarwenGwapo\Documents\C#_Projects\DeCastro_GreenTransit\obj\Debug\net8.0\DeCastro_GreenTransit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MarwenGwapo\Documents\C#_Projects\DeCastro_GreenTransit\obj\Debug\net8.0\DeCastro_GreenTransit.AssemblyInfoInputs.cache
+C:\Users\MarwenGwapo\Documents\C#_Projects\DeCastro_GreenTransit\obj\Debug\net8.0\DeCastro_GreenTransit.AssemblyInfo.cs
+C:\Users\MarwenGwapo\Documents\C#_Projects\DeCastro_GreenTransit\obj\Debug\net8.0\DeCastro_GreenTransit.csproj.CoreCompileInputs.cache
+C:\Users\MarwenGwapo\Documents\C#_Projects\DeCastro_GreenTransit\obj\Debug\net8.0\DeCastro_GreenTransit.dll
+C:\Users\MarwenGwapo\Documents\C#_Projects\DeCastro_GreenTransit\obj\Debug\net8.0\refint\DeCastro_GreenTransit.dll
+C:\Users\MarwenGwapo\Documents\C#_Projects\DeCastro_GreenTransit\obj\Debug\net8.0\DeCastro_GreenTransit.pdb
+C:\Users\MarwenGwapo\Documents\C#_Projects\DeCastro_GreenTransit\obj\Debug\net8.0\DeCastro_GreenTransit.genruntimeconfig.cache
+C:\Users\MarwenGwapo\Documents\C#_Projects\DeCastro_GreenTransit\obj\Debug\net8.0\ref\DeCastro_GreenTransit.dll
